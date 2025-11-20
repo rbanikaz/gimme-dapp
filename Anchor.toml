@@ -1,0 +1,21 @@
+[workspace]
+members = [
+  "programs/hello_dapp"
+]
+
+[provider]
+### cluster = "devnet"  # Commented out - using ANCHOR_PROVIDER_URL instead
+wallet = "/root/.config/solana/hello-devnet.json"
+url = "https://sly-crimson-vineyard.solana-devnet.quiknode.pro/ebc0d4cabbcb92a9e0e622407f8735a36c4db3ae/"
+
+[programs.devnet]
+hello_dapp = "11111111111111111111111111111111"
+
+[programs.localnet]
+hello_dapp = "11111111111111111111111111111111"
+
+[registry]
+url = "https://anchor.projectserum.com"
+
+[scripts]
+test = "npm run test:anchor"
